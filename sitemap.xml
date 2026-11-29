@@ -53,4 +53,24 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://umaucuu-bot.github.io/japan47notes/sapporo-soup-curry.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://umaucuu-bot.github.io/japan47notes/assets/lp-soup-curry.jpg</image:loc>
+      <image:title>Sapporo soup curry — a bowl with chicken leg and twelve vegetables</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://umaucuu-bot.github.io/japan47notes/sapporo-snow-festival-2027.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://umaucuu-bot.github.io/japan47notes/assets/lp-snow-festival.jpg</image:loc>
+      <image:title>Sapporo Snow Festival — Odori Park at night during the festival</image:title>
+    </image:image>
+  </url>
 </urlset>

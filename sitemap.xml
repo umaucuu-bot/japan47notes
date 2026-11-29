@@ -54,6 +54,26 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://umaucuu-bot.github.io/japan47notes/tokyo-1day-itinerary.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://umaucuu-bot.github.io/japan47notes/assets/lp-tokyo.jpg</image:loc>
+      <image:title>Tokyo one-day itinerary — Shibuya Scramble Crossing at night</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://umaucuu-bot.github.io/japan47notes/kyoto-food-guide.html</loc>
+    <lastmod>2026-11-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://umaucuu-bot.github.io/japan47notes/assets/lp-kyoto-food.jpg</image:loc>
+      <image:title>Kyoto food guide — a yudofu set on a lacquer table</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://umaucuu-bot.github.io/japan47notes/sapporo-soup-curry.html</loc>
     <lastmod>2026-11-29</lastmod>
     <changefreq>monthly</changefreq>

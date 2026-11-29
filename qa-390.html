@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>QA 390</title>
+<meta name="robots" content="noindex,nofollow">
+<style>
+body{margin:0;background:#ddd;font:12px/1.4 sans-serif;}
+.row{display:flex;gap:10px;align-items:flex-start;padding:8px;}
+.col{width:390px;flex:0 0 390px;}
+.col h2{margin:0 0 4px;font-size:12px;}
+iframe{width:390px;height:7200px;border:0;background:#fff;display:block;}
+</style></head>
+<body>
+<div class="row">
+  <div class="col"><h2>tokyo</h2><iframe id="f1" src="tokyo-1day-itinerary.html"></iframe></div>
+  <div class="col"><h2>kyoto</h2><iframe id="f2" src="kyoto-food-guide.html"></iframe></div>
+  <div class="col"><h2>home</h2><iframe id="f3" src="./"></iframe></div>
+</div>
+<script>
+window.__qa = function(){
+  return ['f1','f2','f3'].map(function(id){
+    var f=document.getElementById(id), d=f.contentDocument, w=f.contentWindow;
+    if(!d) return {id:id, error:'no document'};
+    var over=[];
+    var all=d.querySelectorAll('*');
+    for(var i=0;i<all.length;i++){
+      var el=all[i], r=el.getBoundingClientRect();
+      if(r.width>0 && (r.right > w.innerWidth + 1 || r.left < -1)){
+        over.push((el.tagName+'.'+(el.className||'')).slice(0,70)+' L'+Math.round(r.left)+' R'+Math.round(r.right));
+        if(over.length>8) break;
+      }
+    }
+    return {id:id, innerW:w.innerWidth, scrollW:d.documentElement.scrollWidth, scrollH:d.documentElement.scrollHeight, overflow:over};
+  });
+};
+</script>
+</body></html>

@@ -172,6 +172,19 @@
   .also .k{display:block;font-size:9.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:4px;}
   .also .t{font-family:"Playfair Display",Georgia,serif;font-size:1.02rem;font-weight:600;line-height:1.3;}
 
+  .tix{list-style:none;margin:0;padding:0;border:1px solid var(--rule);border-radius:7px;background:var(--paper);overflow:hidden;}
+  .tix li + li{border-top:1px solid var(--rule);}
+  .tix a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:10px;align-items:center;
+    text-decoration:none;color:inherit;padding:11px 13px;transition:background .15s ease;}
+  .tix a:hover{background:var(--cream);}
+  .tix .tx-n{display:block;font-family:"Playfair Display",Georgia,serif;font-weight:600;font-size:1rem;line-height:1.25;}
+  .tix .tx-n small{display:block;font-family:"Inter",sans-serif;font-size:11px;font-weight:400;color:var(--muted);margin-top:2px;line-height:1.4;}
+  .tix .tx-p{text-align:right;white-space:nowrap;}
+  .tix .tx-price{display:block;font-size:13px;font-weight:600;color:var(--forest);}
+  .tix .tx-go{display:inline-block;margin-top:2px;font-size:11px;color:var(--muted);}
+  .tix .tx-ad{display:inline-block;margin-left:4px;font-size:8.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:1px 4px;}
+  .tix-note{margin:10px 0 0;font-size:11.5px;line-height:1.6;color:var(--muted);}
+
   .disclosure{border-top:1px solid var(--rule);margin-top:22px;padding-top:14px;font-size:11.5px;line-height:1.65;color:var(--muted);}
   .disclosure strong{display:inline-block;font-size:9.5px;letter-spacing:.14em;border:1px solid var(--rule);border-radius:3px;
     padding:2px 6px;margin-right:6px;color:var(--verm);}
@@ -462,6 +475,43 @@
   <section>
     <div class="container">
       <div class="sec-head">
+        <p class="eyebrow">Also in Tokyo</p>
+        <h2>Three timed tickets and <em>one airport bus.</em></h2>
+        <p class="sec-sub">The rest of what people book before they fly. Prices checked 9 December 2026.</p>
+      </div>
+      <ul class="tix">
+        <li>
+          <a data-offer="tokyo_teamlab_planets" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_teamlab_planets&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F25300-teamlab-planets-toyosu-tokyo-ticket%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="tx-n">teamLab Planets <small>Toyosu · 1 min from Shin-Toyosu · 08:00–22:00</small></span>
+            <span class="tx-p"><span class="tx-price">from US$21.95</span><span class="tx-go">Klook →<span class="tx-ad">ad</span></span></span>
+          </a>
+        </li>
+        <li>
+          <a data-offer="tokyo_teamlab_borderless" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_teamlab_borderless&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F20707-teamlab-borderless-admission-ticket-tokyo%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="tx-n">teamLab Borderless <small>Azabudai Hills · direct from Kamiyacho · 08:30–21:00</small></span>
+            <span class="tx-p"><span class="tx-price">from US$22.25</span><span class="tx-go">Klook →<span class="tx-ad">ad</span></span></span>
+          </a>
+        </li>
+        <li>
+          <a data-offer="tokyo_harry_potter" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_harry_potter&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F84374-warner-bros-studio-tour-tokyo-making-harry-potter%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="tx-n">Harry Potter Studio Tour <small>Toshimaen · 2 min on foot · 08:30–19:00</small></span>
+            <span class="tx-p"><span class="tx-price">from US$38.15</span><span class="tx-go">Klook →<span class="tx-ad">ad</span></span></span>
+          </a>
+        </li>
+        <li>
+          <a data-offer="narita_airport_bus" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=narita_airport_bus&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F2274-narita-airport-limousine-bus-tokyo%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="tx-n">Narita limousine bus <small>Airport to central Tokyo · QR boarding</small></span>
+            <span class="tx-p"><span class="tx-price">from US$17.89</span><span class="tx-go">Klook →<span class="tx-ad">ad</span></span></span>
+          </a>
+        </li>
+      </ul>
+      <p class="tix-note">All four are timed or dated entry, so book the day you want rather than the week you fly. Code <strong>YEARENDJPATT5</strong> takes 5% off the three attraction tickets at Klook checkout until 31 December 2026; the bus fare is not part of that promo.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
         <p class="eyebrow">Keep going</p>
         <h2>Same trip, <em>next city.</em></h2>
       </div>
@@ -473,7 +523,7 @@
       </ul>
       <div class="disclosure">
         <strong>#affiliate</strong>
-        One link on this page is an affiliate link to Klook. If you book through it, Japan 47 Notes may earn a small commission at no extra cost to you. US$ figures are approximate conversions from yen at about ¥159 = US$1; the rate at checkout decides. Opening hours, fares and prices were checked in November 2026 — temples and shops change their hours with the season, so confirm before you travel.
+        Some links on this page are affiliate links to Klook. If you book through it, Japan 47 Notes may earn a small commission at no extra cost to you. US$ figures are approximate conversions from yen at about ¥159 = US$1; the rate at checkout decides. Opening hours, fares and prices were checked in November 2026 — temples and shops change their hours with the season, so confirm before you travel.
       </div>
     </div>
   </section>

@@ -426,6 +426,7 @@
       <div class="cta">
         <h2>Or eat the market with a guide</h2>
         <p>A 1.5-hour small-group walk through Nishiki Market and the back streets, with the tastings chosen for you — useful if you would rather not point at a case in Japanese on your first morning.</p>
+        <p><b>From US$18.69 per person</b> on Klook (checked 9 December 2026) · departures 09:00, 11:30, 14:00 and 16:30 · groups of 1–15 · English guide · free cancellation up to 24 hours before.</p>
         <a class="btn" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=kyoto_nishiki_tour&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F221892-kyoto-nishiki-market-1-5-hour-small-group-walking-tour%2F" target="_blank" rel="noopener sponsored">Check Nishiki Market tour dates on Klook
           <small>#affiliate · no extra cost to you</small></a>
         <p class="note">Prices, dates and availability change. Confirm the date you want before you pay.</p>
@@ -477,6 +478,28 @@
   }
   btns.forEach(function(b){ b.addEventListener('click', function(){ cur = b.getAttribute('data-cur'); render(); }); });
   if(money.length){ render(); }
+})();
+</script>
+<script>
+/* affiliate click measurement: which offer, from which page (GA4 event) */
+(function(){
+  var short={rABYZm35:'jr-east-pass',sXuwb50i:'jr-hokkaido-pass',QrEfiocy:'hokkaido-tours',l4SSCeiD:'aomori-hakkoda',ncM4IHxm:'sapporo-ramen',x1aM9z3P:'aomori-food',VAb9OuJn:'airalo-esim',iuBAXfhx:'saily-esim'};
+  function offerId(a){
+    if(a.getAttribute('data-offer')) return a.getAttribute('data-offer');
+    var h=a.href||'';
+    var m=/[?&]sub_id=([^&]+)/.exec(h);
+    if(m) return decodeURIComponent(m[1]);
+    for(var k in short){ if(h.indexOf(k)!==-1) return short[k]; }
+    return 'other';
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    while(t && t.nodeType===1 && t.tagName!=='A'){ t=t.parentNode; }
+    if(!t || t.nodeType!==1) return;
+    if(!/(^|\s)sponsored(\s|$)/.test(t.getAttribute('rel')||'')) return;
+    if(typeof gtag!=='function') return;
+    gtag('event','affiliate_click',{offer_id:offerId(t),link_url:t.href,link_domain:(t.hostname||''),page_path:location.pathname});
+  },{capture:true});
 })();
 </script>
 </body>

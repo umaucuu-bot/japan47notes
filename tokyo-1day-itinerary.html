@@ -155,6 +155,16 @@
   .cta .note{font-size:11.5px;color:#B9C6BC;margin-top:10px;line-height:1.5;}
   .cta .note strong{color:#FFF9EC;}
 
+  .booknow{display:block;text-decoration:none;color:inherit;background:var(--paper);border:1px solid var(--rule);
+    border-left:3px solid var(--verm);border-radius:5px;padding:11px 13px;margin:13px 0 4px;
+    transition:border-color .15s ease,box-shadow .15s ease;}
+  .booknow:hover{border-color:#CDBF9F;border-left-color:var(--verm);box-shadow:0 8px 20px rgba(34,32,29,.06);}
+  .booknow .bn-k{display:flex;align-items:center;gap:8px;font-size:9px;letter-spacing:.13em;text-transform:uppercase;color:var(--verm);font-weight:600;margin-bottom:4px;}
+  .booknow .ad{margin-left:auto;font-size:9px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);border:1px solid var(--rule);border-radius:3px;padding:2px 5px;}
+  .booknow .bn-t{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.02rem;font-weight:600;line-height:1.26;}
+  .booknow .bn-s{display:block;font-size:12px;line-height:1.5;color:var(--muted);margin-top:3px;}
+  .booknow .bn-go{display:inline-block;margin-top:7px;font-size:12px;font-weight:600;color:var(--forest);border-bottom:1px solid rgba(31,59,51,.3);}
+
   .also{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:0;padding:0;list-style:none;}
   .also a{display:block;text-decoration:none;border:1px solid var(--rule);border-radius:6px;background:var(--paper);
     padding:14px 16px;transition:border-color .15s ease;}
@@ -379,6 +389,12 @@
               <span>Last entry <b>21:20</b></span>
             </div>
             <p>The scramble crossing is busiest from 17:30 and best seen from above. <b>Miyashita Park</b> (free, open 8:00–23:00; shops 11:00–21:00) has a rooftop lawn over the station, and <b>Shibuya Sky</b> is the paid rooftop 229 m up: <span class="money" data-usd="US$17" data-jpy="¥2,700"><span class="p-main">US$17</span><span class="p-alt">¥2,700</span></span> online before 15:00, <span class="money" data-usd="US$21" data-jpy="¥3,400"><span class="p-main">US$21</span><span class="p-alt">¥3,400</span></span> from 15:00, plus ¥300 at the counter. Book a 20-minute slot two weeks ahead if you want sunset.</p>
+            <a class="booknow" data-offer="shibuya-sky" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_shibuya_sky&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F70672-shibuya-sky-tokyo%2F" target="_blank" rel="sponsored noopener noreferrer">
+              <span class="bn-k">Book this stop <span class="ad">ad</span></span>
+              <span class="bn-t">Shibuya Sky, timed entry — from US$18.35</span>
+              <span class="bn-s">Slots open about 15 days ahead and the sunset ones go in minutes. From 19 Nov 2026 every Klook ticket holder shows the <b>original passport</b> at the gate — a QR code alone is not enough.</span>
+              <span class="bn-go">Check the date you want on Klook →</span>
+            </a>
             <a class="map" href="https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Sky%20Shibuya%20Scramble%20Square" target="_blank" rel="noopener">Google Maps ↗</a>
           </div>
         </li>
@@ -435,7 +451,7 @@
     <div class="container">
       <div class="cta">
         <h2>Shibuya Sky, timed entry</h2>
-        <p>If you want the rooftop at sunset, the 20-minute entry slots sell out about two weeks ahead. Klook sells the same timed ticket from about US$17, and every visitor needs their passport at the gate.</p>
+        <p>If you want the rooftop at sunset, the 20-minute entry slots sell out about two weeks ahead. Klook sells the same timed ticket from <b>US$18.35</b> (checked 9 December 2026), and from 19 November 2026 every visitor on a Klook ticket needs the original passport at the gate.</p>
         <a class="btn" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_shibuya_sky&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F70672-shibuya-sky-tokyo%2F" target="_blank" rel="noopener sponsored">Check Shibuya Sky dates on Klook
           <small>#affiliate · no extra cost to you</small></a>
         <p class="note">Year-end promo: use code <strong>YEARENDJPATT5</strong> at Klook checkout for 5% off Shibuya Sky tickets (valid through Dec 31, 2026). Prices, slots and availability change. Confirm the date you want before you pay.</p>
@@ -487,6 +503,28 @@
   }
   btns.forEach(function(b){ b.addEventListener('click', function(){ cur = b.getAttribute('data-cur'); render(); }); });
   if(money.length){ render(); }
+})();
+</script>
+<script>
+/* affiliate click measurement: which offer, from which page (GA4 event) */
+(function(){
+  var short={rABYZm35:'jr-east-pass',sXuwb50i:'jr-hokkaido-pass',QrEfiocy:'hokkaido-tours',l4SSCeiD:'aomori-hakkoda',ncM4IHxm:'sapporo-ramen',x1aM9z3P:'aomori-food',VAb9OuJn:'airalo-esim',iuBAXfhx:'saily-esim'};
+  function offerId(a){
+    if(a.getAttribute('data-offer')) return a.getAttribute('data-offer');
+    var h=a.href||'';
+    var m=/[?&]sub_id=([^&]+)/.exec(h);
+    if(m) return decodeURIComponent(m[1]);
+    for(var k in short){ if(h.indexOf(k)!==-1) return short[k]; }
+    return 'other';
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    while(t && t.nodeType===1 && t.tagName!=='A'){ t=t.parentNode; }
+    if(!t || t.nodeType!==1) return;
+    if(!/(^|\s)sponsored(\s|$)/.test(t.getAttribute('rel')||'')) return;
+    if(typeof gtag!=='function') return;
+    gtag('event','affiliate_click',{offer_id:offerId(t),link_url:t.href,link_domain:(t.hostname||''),page_path:location.pathname});
+  },{capture:true});
 })();
 </script>
 </body>

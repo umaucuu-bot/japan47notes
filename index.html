@@ -629,6 +629,44 @@
   footer a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule);}
   footer a:hover{color:var(--ink);}
 
+  /* ---------- book first (money strip) ---------- */
+  .bookfirst{background:var(--paper);border-bottom:1px solid var(--rule);padding:clamp(15px,1.9vw,22px) 0 clamp(17px,2.1vw,24px);}
+  .bf-head{display:flex;flex-wrap:wrap;align-items:flex-end;gap:6px 26px;margin-bottom:11px;}
+  .bf-head > div{max-width:33rem;}
+  .bf-head .eyebrow{margin-bottom:5px;}
+  .bf-head h2{margin:0;}
+  .bf-sub{margin:0;max-width:31rem;font-size:12.5px;line-height:1.55;color:var(--muted);}
+  .bf-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;}
+  .bf-grid > li{display:flex;}
+  .bf-card{
+    display:flex;flex-direction:column;width:100%;height:100%;
+    background:var(--cream);border:1px solid var(--rule);border-radius:7px;padding:11px 12px 10px;
+    text-decoration:none;color:inherit;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;
+  }
+  .bf-card:hover{transform:translateY(-2px);border-color:#CDBF9F;box-shadow:0 10px 22px rgba(34,32,29,.07);}
+  .bf-tag{display:flex;align-items:center;gap:6px;margin-bottom:7px;flex-wrap:wrap;}
+  .bf-tag .ad{margin-left:auto;}
+  .bf-t{display:block;font-family:"Playfair Display",Georgia,serif;font-size:.99rem;font-weight:600;line-height:1.24;}
+  .bf-price{display:block;font-family:"Playfair Display",Georgia,serif;font-size:1.2rem;font-weight:600;line-height:1.15;margin:6px 0 5px;letter-spacing:-.01em;}
+  .bf-price .bf-jpy{font-family:"Inter",sans-serif;font-size:10.5px;font-weight:400;letter-spacing:.02em;color:var(--muted);margin-left:4px;}
+  .bf-why{display:block;font-size:11px;line-height:1.45;color:var(--muted);}
+  .bf-go{margin-top:auto;padding-top:8px;font-size:11px;font-weight:600;letter-spacing:.02em;color:var(--forest);}
+  .bf-note{margin:10px 0 0;font-size:10.5px;line-height:1.5;color:var(--muted-light);}
+  .bf-note a{color:var(--muted);}
+  @media (max-width:980px){.bf-grid{grid-template-columns:repeat(2,minmax(0,1fr));}}
+  @media (max-width:640px){
+    .bookfirst{padding:13px 0 15px;}
+    .bf-head{margin-bottom:8px;}
+    .bf-head h2{font-size:1.4rem;}
+    .bf-sub{font-size:11.5px;line-height:1.5;}
+    .bf-grid{gap:8px;}
+    .bf-card{padding:10px 10px 9px;}
+    .bf-t{font-size:.92rem;}
+    .bf-price{font-size:1.06rem;margin:5px 0 4px;}
+    .bf-why{font-size:10.5px;}
+    .bf-go{font-size:10.5px;}
+  }
+
   /* reveal */
   .js .reveal{opacity:0;transform:translateY(12px);}
   .js .reveal.in{opacity:1;transform:none;transition:opacity .6s ease,transform .6s cubic-bezier(.2,.7,.3,1);}
@@ -907,6 +945,7 @@
       <span>Japan 47 Notes</span>
     </a>
     <nav class="site-nav" aria-label="Sections">
+      <a href="#bookfirst">Book first</a>
       <a href="#guides">Guides</a>
       <a href="#seasonal">Seasonal</a>
       <a href="#checklist">Checklist</a>
@@ -930,9 +969,9 @@
             Get the free checklist
             <small>A4 PDF · 5 pages · no sign-up</small>
           </a>
-          <a class="btn btn-ghost" href="#seasonal">
-            Winter ski &amp; sakura
-            <small>2026–27 lift tickets · 2027 tours</small>
+          <a class="btn btn-ghost" href="#bookfirst">
+            Book before you fly
+            <small>JR pass · eSIM · timed tickets</small>
           </a>
         </div>
         <ul class="stats">
@@ -961,6 +1000,58 @@
       <span class="live-latest">161 pins published · Akita Part 3 &amp; winter ski Part 3 live</span>
     </div>
   </div>
+
+  <!-- ============ BOOK FIRST (the four things that cost money) ============ -->
+  <section class="bookfirst" id="bookfirst">
+    <div class="container">
+      <div class="bf-head">
+        <div>
+          <p class="eyebrow">Book before you fly</p>
+          <h2>Four things that <em>sell out first.</em></h2>
+        </div>
+        <p class="bf-sub">Everything else here is free to read. These four are the parts of a Japan trip that have to be bought — and the ones that run out: timed tickets, dated lift passes, and a rail pass you must buy before you land.</p>
+      </div>
+      <ul class="bf-grid">
+        <li>
+          <a class="bf-card" data-offer="jr-east-pass" href="https://klook.tpk.mx/rABYZm35" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="bf-tag"><span class="badge">Biggest per-booking value</span><span class="ad">ad</span></span>
+            <span class="bf-t">JR EAST PASS · 5 days</span>
+            <span class="bf-price">US$216<span class="bf-jpy">≈ ¥35,000</span></span>
+            <span class="bf-why">One Tokyo–Aomori return costs about the same, and the pass has to be bought before you fly. Foreign passport required.</span>
+            <span class="bf-go">Check dates on Klook →</span>
+          </a>
+        </li>
+        <li>
+          <a class="bf-card" data-offer="airalo-esim" href="https://airalo.tpk.mx/VAb9OuJn" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="bf-tag"><span class="badge alt">Everyone needs one</span><span class="ad">ad</span></span>
+            <span class="bf-t">Japan eSIM · Airalo</span>
+            <span class="bf-price">US$18<span class="bf-jpy">10GB · 30 days</span></span>
+            <span class="bf-why">From US$4 for 1GB. Install it at home on Wi-Fi, switch it on in the arrivals hall — no pocket Wi-Fi to return.</span>
+            <span class="bf-go">See Airalo plans →</span>
+          </a>
+        </li>
+        <li>
+          <a class="bf-card" data-offer="shibuya-sky" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=tokyo_shibuya_sky&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F70672-shibuya-sky-tokyo%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="bf-tag"><span class="badge sakura">Sells out</span><span class="ad">ad</span></span>
+            <span class="bf-t">Shibuya Sky · timed entry</span>
+            <span class="bf-price">US$18.35<span class="bf-jpy">≈ ¥2,900</span></span>
+            <span class="bf-why">20-minute slots, released about two weeks ahead; sunset goes first. Every visitor shows a passport at the gate.</span>
+            <span class="bf-go">Check dates on Klook →</span>
+          </a>
+        </li>
+        <li>
+          <a class="bf-card" data-offer="hakuba-ski" href="https://tp.media/r?campaign_id=137&amp;marker=807086&amp;p=4110&amp;sub_id=hakuba_ski&amp;trs=602272&amp;u=https%3A%2F%2Fwww.klook.com%2Fen-US%2Factivity%2F134921-hakuba-iwatake-snowfield-1-day-lift-ticket-gear-ski-suits-rental%2F" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="bf-tag"><span class="badge">In season now</span><span class="ad">ad</span></span>
+            <span class="bf-t">Hakuba Iwatake · lift ticket</span>
+            <span class="bf-price">US$46<span class="bf-jpy">≈ ¥7,360</span></span>
+            <span class="bf-why">A dated ticket for December–March, gear rental optional. Check the snow and the price for your day.</span>
+            <span class="bf-go">Check dates on Klook →</span>
+          </a>
+        </li>
+      </ul>
+      <p class="bf-note">Prices checked 8–9 December 2026 on Klook and Airalo; they move with the date. <a href="#affiliate">How the ad links work here</a>.</p>
+    </div>
+  </section>
 
   <div class="container">
   <div class="deep-wrap">
@@ -1479,16 +1570,16 @@
           <a class="rail-feature" href="https://klook.tpk.mx/rABYZm35" target="_blank" rel="sponsored noopener noreferrer">
             <span class="kicker">JR EAST PASS · Tohoku route <span class="ad">ad</span></span>
             <h4>Five days of shinkansen for less than a return to Aomori</h4>
-            <p class="price"><span class="money" data-usd="US$220" data-jpy="¥35,000"><span class="p-main">US$220</span><span class="p-alt">approx. ¥35,000</span></span></p>
-            <p class="price-note">5 consecutive days · 10-day pass <span class="money m-inline" data-usd="US$314" data-jpy="¥50,000"><span class="p-main">US$314</span><span class="p-alt">approx. ¥50,000</span></span> · child 5-day <span class="money m-inline" data-usd="US$110" data-jpy="¥17,500"><span class="p-main">US$110</span><span class="p-alt">approx. ¥17,500</span></span></p>
+            <p class="price"><span class="money" data-usd="US$216" data-jpy="¥35,000"><span class="p-main">US$216</span><span class="p-alt">approx. ¥35,000</span></span></p>
+            <p class="price-note">5 consecutive days · 10-day pass <span class="money m-inline" data-usd="US$312" data-jpy="¥50,000"><span class="p-main">US$312</span><span class="p-alt">approx. ¥50,000</span></span> · child 5-day <span class="money m-inline" data-usd="US$109" data-jpy="¥17,500"><span class="p-main">US$109</span><span class="p-alt">approx. ¥17,500</span></span></p>
             <table class="fare-table">
               <caption class="sr">Fare comparison for Tokyo–Aomori and Tokyo–Morioka against the JR EAST PASS</caption>
               <tbody>
                 <tr><th scope="row">Tokyo → Aomori, Hayabusa one way</th><td><span class="money" data-usd="US$113" data-jpy="¥17,910"><span class="p-main">US$113</span><span class="p-alt">approx. ¥17,910</span></span></td></tr>
                 <tr><th scope="row">Tokyo → Morioka, Hayabusa one way</th><td><span class="money" data-usd="US$96" data-jpy="¥15,250"><span class="p-main">US$96</span><span class="p-alt">approx. ¥15,250</span></span></td></tr>
                 <tr class="total"><th scope="row">Tokyo ↔ Aomori, as a return</th><td><span class="money" data-usd="US$226" data-jpy="¥35,820"><span class="p-main">US$226</span><span class="p-alt">approx. ¥35,820</span></span></td></tr>
-                <tr class="pass"><th scope="row">JR EAST PASS, 5 days</th><td><span class="money" data-usd="US$220" data-jpy="¥35,000"><span class="p-main">US$220</span><span class="p-alt">approx. ¥35,000</span></span></td></tr>
-                <tr class="save"><th scope="row">That return, against the pass</th><td><span class="money" data-usd="US$5 more" data-jpy="¥820 more"><span class="p-main">US$5 more</span><span class="p-alt">approx. ¥820 more</span></span></td></tr>
+                <tr class="pass"><th scope="row">JR EAST PASS, 5 days</th><td><span class="money" data-usd="US$216" data-jpy="¥35,000"><span class="p-main">US$216</span><span class="p-alt">approx. ¥35,000</span></span></td></tr>
+                <tr class="save"><th scope="row">That return, against the pass</th><td><span class="money" data-usd="US$10 more" data-jpy="¥820 more"><span class="p-main">US$10 more</span><span class="p-alt">approx. ¥820 more</span></span></td></tr>
               </tbody>
             </table>
             <ul class="cond">
@@ -1887,6 +1978,28 @@
   } else {
     document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
   }
+})();
+</script>
+<script>
+/* affiliate click measurement: which offer, from which page (GA4 event) */
+(function(){
+  var short={rABYZm35:'jr-east-pass',sXuwb50i:'jr-hokkaido-pass',QrEfiocy:'hokkaido-tours',l4SSCeiD:'aomori-hakkoda',ncM4IHxm:'sapporo-ramen',x1aM9z3P:'aomori-food',VAb9OuJn:'airalo-esim',iuBAXfhx:'saily-esim'};
+  function offerId(a){
+    if(a.getAttribute('data-offer')) return a.getAttribute('data-offer');
+    var h=a.href||'';
+    var m=/[?&]sub_id=([^&]+)/.exec(h);
+    if(m) return decodeURIComponent(m[1]);
+    for(var k in short){ if(h.indexOf(k)!==-1) return short[k]; }
+    return 'other';
+  }
+  document.addEventListener('click',function(e){
+    var t=e.target;
+    while(t && t.nodeType===1 && t.tagName!=='A'){ t=t.parentNode; }
+    if(!t || t.nodeType!==1) return;
+    if(!/(^|\s)sponsored(\s|$)/.test(t.getAttribute('rel')||'')) return;
+    if(typeof gtag!=='function') return;
+    gtag('event','affiliate_click',{offer_id:offerId(t),link_url:t.href,link_domain:(t.hostname||''),page_path:location.pathname});
+  },{capture:true});
 })();
 </script>
 </body>
